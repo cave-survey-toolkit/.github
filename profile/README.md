@@ -28,12 +28,29 @@ Il LiDAR misura la distanza della roccia, le altre due app la calcolano. Per lor
 
 | Programma | Dove gira | Cosa fa | Stato |
 |---|---|---|---|
-| **Cave Survey Toolkit** | Windows 10 e 11 | unisce le scansioni e disegna il rilievo | in uso |
+| **Cave Survey Toolkit** | Windows 10 e 11 | unisce le scansioni e disegna il rilievo | in uso, versione di prova da scaricare |
 | **CST Scan** | iPhone con LiDAR (dal 12 Pro, modelli Pro) | misura le pareti con il LiDAR, registra percorso, stazioni e foto | usata in grotta, in prova su [TestFlight](https://testflight.apple.com/join/Q2TAuyH3) |
-| **Cave Trace** | Android 10 o successivo, compatibile con ARCore e la sua profondità | raccoglie foto per la fotogrammetria, percorso e stazioni | in sviluppo, test interno |
-| **Cave Capture** | Android 10 o successivo a 64 bit, con una Insta360 X3 sul casco | comanda la camera a 360° e segue il percorso nel video | in sviluppo, test interno |
+| **Cave Trace** | Android 10 o successivo, compatibile con ARCore e la sua profondità | raccoglie foto per la fotogrammetria, percorso e stazioni | in sviluppo, test interno, APK di prova |
+| **Cave Capture** | Android 10 o successivo a 64 bit, con una Insta360 X3 sul casco | comanda la camera a 360° e segue il percorso nel video | in sviluppo, test interno, APK di prova |
 
 Le app non sono obbligatorie: il Toolkit lavora anche con le scansioni di Scaniverse o con la nuvola di un laser scanner.
+
+## Scaricare
+
+Sono versioni di prova. Il rilievo va sempre controllato da chi conosce la grotta.
+
+| Programma | Versione | Da dove |
+|---|---|---|
+| **Cave Survey Toolkit** per Windows | 0.270.0 | [CaveSurveyToolkit-Setup-0.270.0.exe](https://github.com/cave-survey-toolkit/.github/releases/download/toolkit-0.270.0/CaveSurveyToolkit-Setup-0.270.0.exe) |
+| **CST Scan** per iPhone | 0.21.0, in arrivo; fino ad allora 0.20.8 | [TestFlight](https://testflight.apple.com/join/Q2TAuyH3), aprendo il link sull'iPhone |
+| **Cave Trace** per Android | 0.24.6 | [CaveTrace-0.24.6.apk](https://github.com/cave-survey-toolkit/.github/releases/download/cave-trace-0.24.6/CaveTrace-0.24.6.apk) |
+| **Cave Capture** per Android | 0.43 | [CaveCapture-0.43.apk](https://github.com/cave-survey-toolkit/.github/releases/download/cave-capture-0.43/CaveCapture-0.43.apk) |
+
+- **Toolkit**: il setup non ha ancora una firma digitale. Se Windows mostra «PC protetto da Windows»: *Ulteriori informazioni*, poi *Esegui comunque*. L'installazione scarica Python e le librerie e dura 10-20 minuti. Dentro c'è una **grotta di esempio**, il Pozzo delle Cento Corde: nella finestra d'avvio, *Apri la grotta di esempio*, poi *Calcola il rilievo*.
+- **CST Scan**: la 0.21.0 è stata mandata ad Apple il 26-12-2026 e compare su TestFlight dopo il suo controllo, di solito entro un paio di giorni.
+- **Cave Trace** e **Cave Capture**: scaricare il file sul telefono e aprirlo; Android chiede di consentire l'installazione da questa origine. Valgono 30 giorni dall'installazione, poi si installa sopra la versione più recente: le sessioni restano.
+
+Cosa contiene ogni versione: [note di rilascio](https://github.com/cave-survey-toolkit/.github/releases).
 
 ## Come funziona
 
@@ -314,9 +331,13 @@ Per iPhone con LiDAR. Registra i punti delle pareti con l'istante in cui sono st
 
 Se la posizione si perde, l'app sospende punti e stazioni e chiede di tornare a un cartellino già registrato: inquadrandolo, il lavoro riprende dallo stesso sistema di coordinate. Lo stesso vale per una pausa, per il telefono scarico o per un'altra uscita. Le foto scattate alle stazioni servono a leggere i cartellini e a ritrovare il punto dove il cartellino manca. Quelle lungo il percorso si accendono solo per il video 3D: a Cento Corde ce n'era una ogni 28 cm.
 
+Dalla 0.21 la scansione si sceglie all'inizio. **Guidata**: controlli e consigli a ogni passo. **Libera**: solo gli avvisi gravi, e gli altri consigli dietro un triangolo. Davanti a un cartellino già registrato il tasto della stazione diventa da solo **Ribatti**; **Ferma** è sempre in vista, e da lì si riprende o si salva.
+
+<table><tr><td width="25%" valign="top"><img src="img/ios_nuova_sessione.jpg" width="200" alt="Guidata o libera, scelta alla partenza"><br><sub>Guidata o libera, scelta alla partenza</sub></td><td width="25%" valign="top"><img src="img/ios_schermo.jpg" width="200" alt="Lo schermo mentre si scansiona"><br><sub>Lo schermo mentre si scansiona</sub></td><td width="25%" valign="top"><img src="img/ios_ribatti.jpg" width="200" alt="Un cartellino già registrato: Ribatti"><br><sub>Un cartellino già registrato: Ribatti</sub></td><td width="25%" valign="top"><img src="img/ios_pausa.jpg" width="200" alt="Scansione ferma: riprendere o salvare"><br><sub>Scansione ferma: riprendere o salvare</sub></td></tr></table>
+
 <table><tr><td width="25%" valign="top"><img src="img/ios_controllo.jpg" width="200" alt="Il controllo all'ingresso"><br><sub>Il controllo all'ingresso</sub></td><td width="25%" valign="top"><img src="img/ios_grotta_finora.jpg" width="200" alt="La pianta mentre si cammina"><br><sub>La pianta mentre si cammina</sub></td><td width="25%" valign="top"><img src="img/ios_sezione.jpg" width="200" alt="Una sezione fatta sul posto"><br><sub>Una sezione fatta sul posto</sub></td><td width="25%" valign="top"><img src="img/ios_riepilogo.jpg" width="200" alt="Il riepilogo a fine giro"><br><sub>Il riepilogo a fine giro</sub></td></tr></table>
 
-<table><tr><td width="25%" valign="top"><img src="img/ios_grotta_finora_longi.jpg" width="200" alt="La grotta vista di fianco"><br><sub>La grotta vista di fianco</sub></td><td width="25%" valign="top"><img src="img/ios_colori_veri.jpg" width="200" alt="La pianta con i colori della roccia"><br><sub>La pianta con i colori della roccia</sub></td><td width="25%" valign="top"><img src="img/ios_pausa.jpg" width="200" alt="In pausa: da dove riprendere"><br><sub>In pausa: da dove riprendere</sub></td><td width="25%" valign="top"><img src="img/ios_da_fare.jpg" width="200" alt="Cosa resta per la prossima uscita"><br><sub>Cosa resta per la prossima uscita</sub></td></tr></table>
+<table><tr><td width="25%" valign="top"><img src="img/ios_grotta_finora_longi.jpg" width="200" alt="La grotta vista di fianco"><br><sub>La grotta vista di fianco</sub></td><td width="25%" valign="top"><img src="img/ios_colori_veri.jpg" width="200" alt="La pianta con i colori della roccia"><br><sub>La pianta con i colori della roccia</sub></td><td width="25%" valign="top"><img src="img/ios_3d.jpg" width="200" alt="La grotta in 3D"><br><sub>La grotta in 3D</sub></td><td width="25%" valign="top"><img src="img/ios_da_fare.jpg" width="200" alt="Cosa resta per la prossima uscita"><br><sub>Cosa resta per la prossima uscita</sub></td></tr></table>
 
 A sessione finita l'app prepara una bozza di rilievo: un foglio A3 in PDF con pianta colorata per quota, longitudinale, sezioni, dati, legenda e 3D, da mandare al gruppo appena fuori. Le coordinate dell'ingresso compaiono solo se si accende la voce. Sul foglio c'è scritto che **la deriva non è corretta**: il rilievo vero lo fa il Toolkit.
 
@@ -328,7 +349,7 @@ A sessione finita l'app prepara una bozza di rilievo: un foglio A3 in PDF con pi
 
 Per i telefoni Android senza LiDAR. Il telefono segue il percorso con la fotocamera e scatta foto lungo la strada; le pareti che si vedono sullo schermo sono una stima, e bastano per una bozza di rilievo con pianta, longitudinale, sezione e 3D. Si segnano sul posto prosecuzioni, pozzi, strettoie, acqua, corrente d'aria e armi. Il formato è lo stesso di **CST Scan**, quindi il Toolkit legge la sessione allo stesso modo. La nuvola fitta dalle foto oggi si calcola con un programma a parte, non ancora dentro il Toolkit: per 1200 foto ci sono voluti circa 45 minuti, su un portatile con una scheda NVIDIA.
 
-<table><tr><td width="25%" valign="top"><img src="img/trace_schermo.jpg" width="200" alt="Un cartellino inquadrato"><br><sub>Un cartellino inquadrato</sub></td><td width="25%" valign="top"><img src="img/trace_passaggi.jpg" width="200" alt="Pozzi, acqua, strettoie da segnare"><br><sub>Pozzi, acqua, strettoie da segnare</sub></td><td width="25%" valign="top"><img src="img/trace_grotta_finora.jpg" width="200" alt="La pianta con i colori veri"><br><sub>La pianta con i colori veri</sub></td><td width="25%" valign="top"><img src="img/trace_riepilogo.jpg" width="200" alt="Il riepilogo a fine giro"><br><sub>Il riepilogo a fine giro</sub></td></tr></table>
+<table><tr><td width="25%" valign="top"><img src="img/trace_schermo.jpg" width="200" alt="Un anello chiuso su un cartellino"><br><sub>Un anello chiuso su un cartellino</sub></td><td width="25%" valign="top"><img src="img/trace_passaggi.jpg" width="200" alt="Pozzi, acqua, strettoie da segnare"><br><sub>Pozzi, acqua, strettoie da segnare</sub></td><td width="25%" valign="top"><img src="img/trace_grotta_finora.jpg" width="200" alt="La pianta mentre si cammina"><br><sub>La pianta mentre si cammina</sub></td><td width="25%" valign="top"><img src="img/trace_riepilogo.jpg" width="200" alt="Il riepilogo a fine giro"><br><sub>Il riepilogo a fine giro</sub></td></tr></table>
 
 Prima di partire l'app controlla bussola, luce, spazio libero e GPS. Durante il percorso avvisa quando mancano foto della volta o quando una parete è stata vista da una posizione sola, perché quei punti a casa non si potrebbero più ricostruire.
 
@@ -409,9 +430,9 @@ Si apre nell'unione, si guarda il taglio e si stacca, oppure si sceglie un'altra
 
 Il Toolkit è **gratuito per usi non commerciali**: speleologia, catasto, studio, ricerca e didattica. Per un incarico pagato serve un permesso scritto. Il codice non è pubblico, tutti i diritti riservati.
 
-**CST Scan** per iPhone si scarica da TestFlight: [testflight.apple.com/join/Q2TAuyH3](https://testflight.apple.com/join/Q2TAuyH3).
+Il setup del Toolkit, **CST Scan** su TestFlight e gli APK di **Cave Trace** e **Cave Capture** sono nella tabella [Scaricare](#scaricare).
 
-Per avere il Toolkit, segnalare un errore o inviare le scansioni di una grotta che non si uniscono: [cavesurveytoolkit@gmail.com](mailto:cavesurveytoolkit@gmail.com)
+Per segnalare un errore o inviare le scansioni di una grotta che non si uniscono: [cavesurveytoolkit@gmail.com](mailto:cavesurveytoolkit@gmail.com)
 
 ## Fonti e software usati
 
