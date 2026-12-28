@@ -146,11 +146,17 @@ Tutte le sezioni si confrontano alla stessa scala, dall'ingresso al fondo.
 
 ### Misure e controlli
 
-Sviluppo reale e planimetrico, dislivello, estensione e volume. I rami sotto i 4 metri non contano nello sviluppo, come nelle norme del catasto SSI. Il dislivello si prende dal punto più alto e più basso del pavimento di tutta la grotta, non solo lungo l'asse. Se la grotta è nel catasto ligure, i dati della scheda si leggono da lì e restano un confronto: **non correggono mai il rilievo**.
+Sviluppo reale e planimetrico, dislivello, estensione e volume. I rami sotto i 4 metri non contano nello sviluppo, come nelle norme del catasto SSI. Il dislivello si prende dal punto più alto e più basso del pavimento di tutta la grotta, non solo lungo l'asse.
 
 Accanto ai numeri c'è l'elenco degli avvisi: buchi nella scansione, sezioni con il contorno incompleto, bussole in disaccordo, rami che forse continuano, altri possibili ingressi. Non sono errori del programma, sono i punti da guardare prima di considerare finito il rilievo.
 
 ![Numeri e avvisi di Staricco](img/numeri.jpg)
+
+### Dati dal catasto ligure
+
+Se la grotta è nel [Catasto Speleologico Ligure](https://www.catastogrotte.net/liguria/it/), il programma si collega al sito e ne legge la scheda pubblica. Si cerca per nome, numero o comune. Dalla scheda si riempiono le voci del cartiglio ancora vuote: nome, numero, comune, località, area carsica, coordinate e quota dell'ingresso e, quando ci sono, formazione geologica, idrologia e meteorologia. Quelle già scritte a mano restano, a meno di scegliere di sostituirle.
+
+Sviluppo, dislivello ed estensione del catasto servono solo da confronto con la scansione, nel foglio di note che accompagna la tavola: **non correggono mai il rilievo**.
 
 ### Cartiglio
 
@@ -296,6 +302,7 @@ Sono errori interni al rilievo. **Manca ancora la verifica con una poligonale mi
 - Oltre i 5 metri il LiDAR del telefono non vede. Nelle sale alte la volta può mancare, e il disegno lo segnala.
 - Il nord va controllato con una misura di bussola vera fra due punti riconoscibili.
 - Simboli, salti e ingressi proposti dal programma vanno verificati da chi è stato in grotta.
+- Il collegamento al catasto per adesso c'è solo con quello ligure, e solo in lettura: il programma non scarica i rilievi già depositati e non invia al catasto né dati né rilievi. Per le grotte di altre regioni le voci si scrivono a mano.
 
 ## Le app per la grotta
 
@@ -400,7 +407,7 @@ Il formato E57 non è ancora letto: va convertito prima in LAS o PTS.
 - scheda grafica con OpenGL, per il 3D e il video
 - per i video della X3: scheda NVIDIA RTX con almeno 8 GB e circa 30 GB liberi
 
-L'installazione scarica Python e le librerie e dura 10-20 minuti. Non servono permessi da amministratore. I calcoli si fanno sul PC, **le scansioni non vengono mandate a nessuno**; internet serve per i dati del catasto, il modello del terreno e le cartine. L'interfaccia è in italiano e in inglese.
+L'installazione scarica Python e le librerie e dura 10-20 minuti. Non servono permessi da amministratore. I calcoli si fanno sul PC, **le scansioni non vengono mandate a nessuno**; internet serve per i dati del catasto ligure, il modello del terreno e le cartine. L'interfaccia è in italiano e in inglese.
 
 ## Domande frequenti
 
@@ -439,3 +446,5 @@ Per segnalare un errore o inviare le scansioni di una grotta che non si uniscono
 Fra le librerie libere su cui si appoggiano i programmi: Open3D, NumPy, SciPy, laspy, OpenCV, PyVista, Matplotlib e Qt nel Toolkit, OpenVIO e Ceres Solver in **Cave Capture**. **Cave Trace** usa ARCore di Google e, per la nuvola dalle foto, COLMAP. Le pareti dai video della X3 si calcolano con MASt3R (NAVER LABS Europe, CC BY-NC-SA 4.0) e MASt3R-Fusion: quella parte è solo per usi non commerciali.
 
 Nelle immagini di questa pagina: terreno TINITALY 1.1 (INGV, CC BY 4.0), elementi esterni © OpenStreetMap, vegetazione Meta/WRI (CC BY 4.0).
+
+Le schede delle grotte liguri sono del Catasto Speleologico Ligure.
