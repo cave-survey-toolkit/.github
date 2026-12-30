@@ -182,7 +182,7 @@ Una finestra sola elenca tutti i file che si possono produrre, con la data dell'
 
 ## Le grotte fatte finora
 
-Il Toolkit ha prodotto la tavola di **15 grotte**. Sviluppo e dislivello si riferiscono alla parte scansionata, che in alcuni casi è solo un pezzo della grotta: agli Scogli Neri, per esempio, sono i primi 60 metri. Diverse scansioni sono state fatte da altri speleologi.
+Il Toolkit ha prodotto la tavola di **16 grotte**. Sviluppo e dislivello si riferiscono alla parte scansionata, che in alcuni casi è solo un pezzo della grotta: agli Scogli Neri, per esempio, sono i primi 60 metri. Diverse scansioni sono state fatte da altri speleologi.
 
 | Grotta | Catasto | Scansioni fatte con | Sviluppo scansionato | Dislivello |
 |---|---|---|---|---|
@@ -194,6 +194,7 @@ Il Toolkit ha prodotto la tavola di **15 grotte**. Sviluppo e dislivello si rife
 | Grotta dell'Orso | Piemonte | **CST Scan**, senza cartellini | 253 m | 16 m |
 | Grotta della Ferrovia | LI 95 | Scaniverse | 48 m | 7 m |
 | Grotta della Pollera | LI 24 | laser scanner da treppiede | 638 m | 68 m |
+| Grotta di Valdemino | LI 160 | **CST Scan** con cartellini, più una nuvola da foto nella prima sala | 511 m | 28 m |
 | Grotta Staricco | LI 136 | **CST Scan** con cartellini, più Scaniverse | 250 m | 29 m |
 | Inghiottitoio Pian della Noce | LI 936 | Scaniverse | 23 m | 11 m |
 | Murgantin | LI 765 | Scaniverse | 191 m | 23 m |
@@ -204,7 +205,7 @@ Il Toolkit ha prodotto la tavola di **15 grotte**. Sviluppo e dislivello si rife
 
 Buranco de Strie è in due pezzi, perché il programma non ha trovato una sovrapposizione abbastanza sicura per unirli. I numeri del pezzo più lungo sono ancora da controllare.
 
-**Solo Cento Corde e Staricco hanno i cartellini.** Nelle altre la forma della grotta c'è, ma mancano punti fissi su cui misurare l'errore, e sulla precisione non c'è una certezza. La Pollera è un caso a parte: viene da un laser scanner su treppiede, che non deriva camminando come un telefono.
+**Solo Cento Corde, Staricco e Valdemino hanno i cartellini.** Nelle altre la forma della grotta c'è, ma mancano punti fissi su cui misurare l'errore, e sulla precisione non c'è una certezza. La Pollera è un caso a parte: viene da un laser scanner su treppiede, che non deriva camminando come un telefono.
 
 ## Quanto è preciso
 
@@ -289,6 +290,46 @@ Queste distanze sono quelle registrate dal telefono, prima di ogni correzione. D
 
 La grotta è stata corretta solo con le pareti viste due volte, e una scansione si è spostata fino a 4,5 metri. Meno di metà delle scansioni, il 45 %, sta su un anello: per le altre non c'è un controllo. La forma generale si legge, ma le misure vanno prese con cautela. È il motivo per cui conviene mettere i cartellini.
 
+### Valdemino: tre app nella stessa grotta
+
+Il 27-12-2026, alla Grotta di Valdemino (LI 160 SV, Borgio Verezzi), le tre app sono state usate nella stessa uscita. È un rilievo parziale: 511 m dei 1442 m a catasto, 27,5 m di dislivello, tre ingressi.
+
+<table><tr><td width="33%" valign="top"><img src="img/foto_valdemino_porta.jpg" width="270" alt="Grotta di Valdemino, la porta d'ingresso"><br><sub>Grotta di Valdemino, la porta d'ingresso</sub></td><td width="33%" valign="top"><img src="img/foto_valdemino_concrezioni.jpg" width="270" alt="Grotta di Valdemino, concrezioni"><br><sub>Grotta di Valdemino, concrezioni</sub></td><td width="33%" valign="top"><img src="img/foto_valdemino_cs3.jpg" width="270" alt="Grotta di Valdemino, un cartellino fra le concrezioni"><br><sub>Grotta di Valdemino, un cartellino fra le concrezioni</sub></td></tr></table>
+
+Con **CST Scan** sono state fatte quattro sessioni con due iPhone. Il Toolkit ha unito da solo 453 pezzi di scansione su 456.
+
+![Tavola A0 della Grotta di Valdemino](img/tavola_valdemino.jpg)
+
+*La tavola uscita dal programma: pianta in scala 1:200 colorata per quota, longitudinale, 19 sezioni e i tre ingressi.*
+
+In questa grotta c'è una poligonale già misurata, e il rilievo è stato confrontato con quella: spostato e girato tutto intero, senza piegarlo e senza cambiarne la scala. **Le quote tornano**: su 15 punti e 23 m di discesa la differenza è di 7 cm di solito e di 24 cm al massimo. **La pianta non è verificata**: le gallerie sono larghe, e i punti della poligonale cadono dentro la galleria anche piegando apposta il rilievo di 4 gradi. Per la pianta serve un'altra misura.
+
+![Valdemino: il rilievo iPhone e i capisaldi della poligonale](img/valdemino_poligonale.jpg)
+
+*In azzurro il rilievo di **CST Scan**, in arancione la poligonale con i suoi 24 capisaldi. A destra il profilo e le differenze di quota, caposaldo per caposaldo.*
+
+**Cave Capture** e **Cave Trace** sono state confrontate con il rilievo di **CST Scan**, posando ogni loro pezzo intero sopra quello dell'iPhone. È un confronto fra app, non con una misura indipendente.
+
+| | Cave Capture, con Insta360 X3 | Cave Trace, telefono Android |
+|---|---|---|
+| Tratto ripreso | da CS1 a CS6, in tre video | da CS5 a CS10 |
+| Pareti rispetto a CST Scan | 4-6 cm | circa 4 cm |
+| Spostamento lungo la strada | 24-31 cm di solito, fino a 1,2 m al buio | 39 cm di solito, fino a 61 cm |
+| Distanze fra i cartellini | più corte, fino al 3 % | più corte, fino al 2 % |
+| Altro | circa 130 m² di volta alta che il LiDAR non raggiunge | vede il 29 % della roccia vista da CST Scan nello stesso tratto |
+
+![Valdemino: iPhone e Insta360 X3 a confronto](img/valdemino_x3.jpg)
+
+*In azzurro quello che ha visto l'iPhone con **CST Scan**, in arancione la Insta360 X3 con **Cave Capture**. La croce è un cartellino letto dall'iPhone, il pallino lo stesso cartellino letto dalla X3.*
+
+![Valdemino: iPhone e Cave Trace a confronto](img/valdemino_trace.jpg)
+
+*Lo stesso confronto con **Cave Trace**, da CS5 a CS10.*
+
+Le due app seguono la forma della grotta, e sulle pareti stanno a pochi centimetri dal LiDAR. Lungo la strada però accumulano errore. In **Cave Capture** riconoscere i posti dove si ripassa lo porta da 57 a 24 cm. Sono i primi risultati in grotta, con la prima versione del calcolo.
+
+La prova ha fatto uscire anche i difetti da correggere: in **Cave Trace** quasi tutte le foto erano mosse, in **Cave Capture** le distanze vengono corte e al buio va peggio che con la luce.
+
 ### Come leggere questi numeri
 
 I valori «dopo» di Cento Corde e Staricco sono bassi anche perché la correzione avvicina proprio quei punti: dicono che il conto torna, **non quanto il rilievo è preciso**. Per la precisione vale la prova che lascia fuori una ribattuta per volta.
@@ -328,7 +369,7 @@ Nel Toolkit la sessione si apre così: a sinistra stazioni, percorso e foto, al 
 
 **CST Scan** e **Cave Trace** mandano al PC un file unico. Con **Cave Capture** si collegano il telefono e la camera, e il Toolkit copia schizzo e video.
 
-<table><tr><td width="25%" valign="top"><img src="img/trace_sessione.jpg" width="200" alt="Cave Trace: la sessione da mandare al PC"><br><sub>Cave Trace: la sessione da mandare al PC</sub></td><td width="25%" valign="top"><img src="img/cap_sessione.jpg" width="200" alt="Cave Capture: la sessione con pianta, 3D e tavola"><br><sub>Cave Capture: la sessione con pianta, 3D e tavola</sub></td></tr></table>
+<table><tr><td width="25%" valign="top"><img src="img/valdemino_trace_sessione.jpg" width="200" alt="Cave Trace: una sessione di Valdemino da mandare al PC"><br><sub>Cave Trace: una sessione di Valdemino da mandare al PC</sub></td><td width="25%" valign="top"><img src="img/valdemino_cap_sessione.jpg" width="200" alt="Cave Capture: una sessione di Valdemino con viste, 3D e tavola"><br><sub>Cave Capture: una sessione di Valdemino con viste, 3D e tavola</sub></td></tr></table>
 
 ### CST Scan
 
@@ -356,25 +397,25 @@ A sessione finita l'app prepara una bozza di rilievo: un foglio A3 in PDF con pi
 
 Per i telefoni Android senza LiDAR. Il telefono segue il percorso con la fotocamera e scatta foto lungo la strada; le pareti che si vedono sullo schermo sono una stima, e bastano per una bozza di rilievo con pianta, longitudinale, sezione e 3D. Si segnano sul posto prosecuzioni, pozzi, strettoie, acqua, corrente d'aria e armi. Il formato è lo stesso di **CST Scan**, quindi il Toolkit legge la sessione allo stesso modo. La nuvola fitta dalle foto oggi si calcola con un programma a parte, non ancora dentro il Toolkit: per 1200 foto ci sono voluti circa 45 minuti, su un portatile con una scheda NVIDIA.
 
-<table><tr><td width="25%" valign="top"><img src="img/trace_schermo.jpg" width="200" alt="Un anello chiuso su un cartellino"><br><sub>Un anello chiuso su un cartellino</sub></td><td width="25%" valign="top"><img src="img/trace_passaggi.jpg" width="200" alt="Pozzi, acqua, strettoie da segnare"><br><sub>Pozzi, acqua, strettoie da segnare</sub></td><td width="25%" valign="top"><img src="img/trace_grotta_finora.jpg" width="200" alt="La pianta mentre si cammina"><br><sub>La pianta mentre si cammina</sub></td><td width="25%" valign="top"><img src="img/trace_riepilogo.jpg" width="200" alt="Il riepilogo a fine giro"><br><sub>Il riepilogo a fine giro</sub></td></tr></table>
+<table><tr><td width="25%" valign="top"><img src="img/trace_schermo.jpg" width="200" alt="Un anello chiuso su un cartellino"><br><sub>Un anello chiuso su un cartellino</sub></td><td width="25%" valign="top"><img src="img/trace_passaggi.jpg" width="200" alt="Pozzi, acqua, strettoie da segnare"><br><sub>Pozzi, acqua, strettoie da segnare</sub></td><td width="25%" valign="top"><img src="img/valdemino_trace_pianta.jpg" width="200" alt="La pianta di una sessione a Valdemino"><br><sub>La pianta di una sessione a Valdemino</sub></td><td width="25%" valign="top"><img src="img/valdemino_trace_riepilogo.jpg" width="200" alt="Il riepilogo a fine giro, a Valdemino"><br><sub>Il riepilogo a fine giro, a Valdemino</sub></td></tr></table>
 
 Prima di partire l'app controlla bussola, luce, spazio libero e GPS. Durante il percorso avvisa quando mancano foto della volta o quando una parete è stata vista da una posizione sola, perché quei punti a casa non si potrebbero più ricostruire.
 
-<table><tr><td width="25%" valign="top"><img src="img/trace_controllo.jpg" width="200" alt="Il controllo all'ingresso"><br><sub>Il controllo all'ingresso</sub></td><td width="25%" valign="top"><img src="img/trace_longitudinale.jpg" width="200" alt="La grotta vista di fianco"><br><sub>La grotta vista di fianco</sub></td><td width="25%" valign="top"><img src="img/trace_3d.jpg" width="200" alt="La grotta in 3D"><br><sub>La grotta in 3D</sub></td><td width="25%" valign="top"><img src="img/trace_da_rifare.jpg" width="200" alt="Prima di uscire: cosa rifare"><br><sub>Prima di uscire: cosa rifare</sub></td></tr></table>
+<table><tr><td width="25%" valign="top"><img src="img/trace_controllo.jpg" width="200" alt="Il controllo all'ingresso"><br><sub>Il controllo all'ingresso</sub></td><td width="25%" valign="top"><img src="img/valdemino_trace_longitudinale.jpg" width="200" alt="Valdemino vista di fianco"><br><sub>Valdemino vista di fianco</sub></td><td width="25%" valign="top"><img src="img/valdemino_trace_3d.jpg" width="200" alt="Valdemino in 3D"><br><sub>Valdemino in 3D</sub></td><td width="25%" valign="top"><img src="img/trace_da_rifare.jpg" width="200" alt="Prima di uscire: cosa rifare"><br><sub>Prima di uscire: cosa rifare</sub></td></tr></table>
 
 ### Cave Capture
 
 Per chi ha una Insta360 X3: la camera sta sul casco e le mani restano libere. L'app avvia la ripresa, avvisa subito se la camera si ferma, calcola il percorso mentre si cammina e tiene stazioni, note e nord. A casa il Toolkit ricava percorso e pareti dai due video: circa un'ora e mezza di calcolo ogni 5 minuti di ripresa, con una scheda NVIDIA.
 
-<table><tr><td width="25%" valign="top"><img src="img/cap_controllo.jpg" width="200" alt="Il controllo all'ingresso"><br><sub>Il controllo all'ingresso</sub></td><td width="25%" valign="top"><img src="img/cap_pianta.jpg" width="200" alt="La pianta mentre si cammina"><br><sub>La pianta mentre si cammina</sub></td><td width="25%" valign="top"><img src="img/cap_sezione.jpg" width="200" alt="Una sezione fatta sul posto"><br><sub>Una sezione fatta sul posto</sub></td><td width="25%" valign="top"><img src="img/cap_riepilogo.jpg" width="200" alt="Il riepilogo a fine giro"><br><sub>Il riepilogo a fine giro</sub></td></tr></table>
+<table><tr><td width="25%" valign="top"><img src="img/cap_controllo.jpg" width="200" alt="Il controllo all'ingresso"><br><sub>Il controllo all'ingresso</sub></td><td width="25%" valign="top"><img src="img/valdemino_cap_pianta.jpg" width="200" alt="La pianta di una sessione a Valdemino"><br><sub>La pianta di una sessione a Valdemino</sub></td><td width="25%" valign="top"><img src="img/valdemino_cap_sezione.jpg" width="200" alt="Una sezione a Valdemino"><br><sub>Una sezione a Valdemino</sub></td><td width="25%" valign="top"><img src="img/valdemino_cap_riepilogo.jpg" width="200" alt="Il riepilogo a fine giro, a Valdemino"><br><sub>Il riepilogo a fine giro, a Valdemino</sub></td></tr></table>
 
 Una misura presa a mano fra due stazioni, con un DistoX o con bussola e clinometro, si può confrontare subito con quella dell'app. A fine giro l'app compone una bozza di rilievo in PDF, per avere un'idea della grotta prima del calcolo sul PC.
 
 <table><tr><td width="25%" valign="top"><img src="img/cap_nuova_sessione.jpg" width="200" alt="Una sessione nuova o ripresa"><br><sub>Una sessione nuova o ripresa</sub></td><td width="25%" valign="top"><img src="img/cap_passaggi.jpg" width="200" alt="Pozzi, acqua, aria da segnare"><br><sub>Pozzi, acqua, aria da segnare</sub></td><td width="25%" valign="top"><img src="img/cap_confronto.jpg" width="200" alt="Una misura di controllo col DistoX"><br><sub>Una misura di controllo col DistoX</sub></td><td width="25%" valign="top"><img src="img/cap_cosa_faccio.jpg" width="200" alt="Cosa fare quando qualcosa va storto"><br><sub>Cosa fare quando qualcosa va storto</sub></td></tr></table>
 
-![Bozza di rilievo composta da Cave Capture](img/cap_tavola.jpg)
+![Bozza di rilievo di Valdemino composta da Cave Capture](img/valdemino_cap_tavola.jpg)
 
-<sub>Le schermate delle app vengono dai manuali e mostrano dati di esempio. Cave Capture non è un prodotto Insta360 e non è approvata da Insta360.</sub>
+<sub>Le schermate di Cave Trace e Cave Capture con sessione, pianta, vista di fianco, 3D, sezione, riepilogo e bozza sono della Grotta di Valdemino. Le altre vengono dai manuali e mostrano dati di esempio. Cave Capture non è un prodotto Insta360 e non è approvata da Insta360.</sub>
 
 ## Dalla grotta alla tavola
 
