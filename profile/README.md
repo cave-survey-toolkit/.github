@@ -4,7 +4,7 @@ Il **Cave Survey Toolkit** ricava il rilievo di una grotta dalle scansioni fatte
 
 ![Tavola A0 della Grotta Staricco](img/tavola.jpg)
 
-*Grotta Staricco (LI 136 SV, Borgio Verezzi), tavola in scala 1:100 uscita dal programma: 258 scansioni unite, 65 milioni di punti, 249,9 m di sviluppo e 28,5 m di dislivello.*
+*Grotta Staricco (LI 136 SV, Borgio Verezzi), tavola in scala 1:100 uscita dal programma: 256 scansioni unite, 222,6 m di sviluppo e 28,3 m di dislivello.*
 
 ## Perché
 
@@ -41,7 +41,7 @@ Sono versioni di prova. Il rilievo va sempre controllato da chi conosce la grott
 
 | Programma | Versione | Da dove |
 |---|---|---|
-| **Cave Survey Toolkit** per Windows | 0.270.0 | [CaveSurveyToolkit-Setup-0.270.0.exe](https://github.com/cave-survey-toolkit/.github/releases/download/toolkit-0.270.0/CaveSurveyToolkit-Setup-0.270.0.exe) |
+| **Cave Survey Toolkit** per Windows | 0.291.6 | [CaveSurveyToolkit-Setup-0.291.6.exe](https://github.com/cave-survey-toolkit/.github/releases/download/toolkit-0.291.6/CaveSurveyToolkit-Setup-0.291.6.exe) |
 | **CST Scan** per iPhone | 0.21.0, in arrivo; fino ad allora 0.20.8 | [TestFlight](https://testflight.apple.com/join/Q2TAuyH3), aprendo il link sull'iPhone |
 | **Cave Trace** per Android | 0.24.6 | [CaveTrace-0.24.6.apk](https://github.com/cave-survey-toolkit/.github/releases/download/cave-trace-0.24.6/CaveTrace-0.24.6.apk) |
 | **Cave Capture** per Android | 0.43 | [CaveCapture-0.43.apk](https://github.com/cave-survey-toolkit/.github/releases/download/cave-capture-0.43/CaveCapture-0.43.apk) |
@@ -53,6 +53,8 @@ Sono versioni di prova. Il rilievo va sempre controllato da chi conosce la grott
 Cosa contiene ogni versione: [note di rilascio](https://github.com/cave-survey-toolkit/.github/releases).
 
 ## Come funziona
+
+*Le schermate di Staricco in questa parte vengono dal rilievo di metà dicembre, con 258 scansioni: numeri e sezioni possono essere diversi dalla tavola in cima alla pagina.*
 
 ### Unione delle scansioni
 
@@ -188,24 +190,49 @@ Il Toolkit ha prodotto la tavola di **16 grotte**. Sviluppo e dislivello si rife
 |---|---|---|---|---|
 | Andrassa da Campagna | LI 548 | Scaniverse | 57 m | 22 m |
 | Arma di Pedegallo | non a catasto | Scaniverse | 30 m | 6 m |
-| Buranco de Strie | LI 315 | Scaniverse | da verificare | da verificare |
+| Buranco de Strie | LI 315 | Scaniverse | 31 m | 23 m |
 | Grotta degli Scogli Neri | LI 435 | Scaniverse | 60 m | 4 m |
-| Grotta del Renovo | LI 256 | Scaniverse | 121 m | 10 m |
-| Grotta dell'Orso | Piemonte | **CST Scan**, senza cartellini | 253 m | 16 m |
-| Grotta della Ferrovia | LI 95 | Scaniverse | 48 m | 7 m |
-| Grotta della Pollera | LI 24 | laser scanner da treppiede | 638 m | 68 m |
+| Grotta del Renovo | LI 256 | Scaniverse | 131 m | 10 m |
+| Grotta dell'Orso | Piemonte | **CST Scan**, senza cartellini | 245 m | 16 m |
+| Grotta della Ferrovia | LI 95 | Scaniverse | 46 m | 7 m |
+| Grotta della Pollera | LI 24 | laser scanner da treppiede | 487 m | 68 m |
 | Grotta di Valdemino | LI 160 | **CST Scan** con cartellini, più una nuvola da foto nella prima sala | 511 m | 28 m |
-| Grotta Staricco | LI 136 | **CST Scan** con cartellini, più Scaniverse | 250 m | 29 m |
+| Grotta Staricco | LI 136 | **CST Scan** con cartellini, più Scaniverse | 223 m | 28 m |
 | Inghiottitoio Pian della Noce | LI 936 | Scaniverse | 23 m | 11 m |
-| Murgantin | LI 765 | Scaniverse | 191 m | 23 m |
+| Murgantin | LI 765 | Scaniverse | 198 m | 23 m |
 | Parmorari | non a catasto | altra app per iPhone | 71 m | 5 m |
-| Pozzo delle Cento Corde | LI 137 | **CST Scan** con cartellini | 36 m | 23 m |
-| Tana dell'Ermellino | LI 767 | Scaniverse | 109 m | 8 m |
+| Pozzo delle Cento Corde | LI 137 | **CST Scan** con cartellini | 35 m | 23 m |
+| Tana dell'Ermellino | LI 767 | Scaniverse | 117 m | 8 m |
 | Tana di Monte Grosso | LI 1057 | Scaniverse | 48 m | 12 m |
 
-Buranco de Strie è in due pezzi, perché il programma non ha trovato una sovrapposizione abbastanza sicura per unirli. I numeri del pezzo più lungo sono ancora da controllare.
+Buranco de Strie: i numeri sono quelli del pozzo. Un'altra scansione segue la strada all'aperto e non è unita, perché il programma non ha trovato una sovrapposizione abbastanza sicura.
 
 **Solo Cento Corde, Staricco e Valdemino hanno i cartellini.** Nelle altre la forma della grotta c'è, ma mancano punti fissi su cui misurare l'errore, e sulla precisione non c'è una certezza. La Pollera è un caso a parte: viene da un laser scanner su treppiede, che non deriva camminando come un telefono.
+
+## Confronto con i rilievi tradizionali
+
+Il rilievo del catasto non corregge mai quello del programma, quindi serve da controllo indipendente. Il disegno si appoggia sulla pianta del Toolkit cercando la posizione migliore, con la scala libera entro il 10 %.
+
+![Tre piante del Toolkit con sopra il disegno del catasto](img/confronto_catasto.png)
+
+*In grigio la pianta del Toolkit, in arancio il contorno del disegno. Di Scogli Neri e Strapatente si confronta solo il tratto scansionato: i bordi dritti sono il taglio.*
+
+| Grotta | Disegno | Area in comune | Controllo allo specchio | Metà delle pareti entro | Scala |
+|---|---|---|---|---|---|
+| Scogli Neri, primi 60 m | 1970, 1:500, Gruppo Speleologico CAI Bolzaneto | 74 % | 42 % | 20 cm | uguale entro il 2 % |
+| Arma della Strapatente | 2006, R. Farinazzo, E. Massa, E. Quaglia, D. Vinai (CC BY-NC-SA 2.5) | 76 % | 51 % | 22 cm | uguale entro l'1 % |
+| Tana di Monte Grosso | 1978, Gruppo Speleologico Savonese | 61 % | 43 % | 28 cm | scansione più grande del 6 % |
+
+**Come si leggono.** L'area in comune è quella coperta da tutte e due le piante, divisa per l'area totale. Il controllo ripete il conto col disegno ribaltato allo specchio, sbagliato per forza: più i due numeri sono lontani, più la forma è davvero la stessa. Le pareti si misurano dove le due piante si sovrappongono. In scala 1:500 il tratto della penna copre da solo circa 25 cm.
+
+**Contro una poligonale.** Del Pozzo delle Cento Corde esiste una poligonale del 2010, fatta con altri strumenti. Il percorso ricavato dalla scansione le sta in media a 27 cm in pianta. Nella seconda posizione migliore sarebbe a 2 metri. Lo sviluppo è 35 m contro 32,5.
+
+**Cosa non coincide:**
+
+- a Monte Grosso il disegno ha due rami corti che la scansione non ha preso;
+- a Cento Corde il dislivello è 23,3 m, contro i 20,9 della poligonale e i 24 della scheda del catasto;
+- a Cento Corde, Andrassa e Staricco la sola forma della pianta non basta a decidere: il disegno combacia quasi uguale anche allo specchio;
+- a Scogli Neri il nord della tavola è preso dal disegno, quindi non è verificato.
 
 ## Quanto è preciso
 
@@ -213,8 +240,8 @@ Queste sono le misure sulle due grotte rilevate con **CST Scan** e i cartellini 
 
 | Grotta | Scansioni | Chiusura tipica prima | Dopo la correzione |
 |---|---|---|---|
-| Grotta Staricco | 258 | 10,5 cm | 2,1 cm |
-| Pozzo delle Cento Corde | 133 | 4,7 cm | 2,0 cm |
+| Grotta Staricco | 256 | 14,1 cm | 2,3 cm |
+| Pozzo delle Cento Corde | 133 | 5,5 cm | 2,0 cm |
 
 La chiusura dopo la correzione è un numero ottimista, perché si misura sugli stessi punti usati per correggere. A Cento Corde, in una prova a parte, il calcolo è stato quindi rifatto lasciando fuori una ribattuta per volta e misurando l'errore proprio lì: **2,4 cm di mediana**, e nove volte su dieci meno di 6,8 cm.
 
@@ -231,7 +258,7 @@ I conti nelle tabelle sono questi:
 - **Mediana**: si mettono le distanze in fila dalla più piccola alla più grande e si prende quella in mezzo. Metà dei confronti sta sotto e metà sopra. Se sono in numero pari, si fa la media delle due centrali. Rispetto alla media, un solo valore molto grande non la sposta.
 - **Caso peggiore**: la distanza più grande della fila. Dice quanto si può sbagliare in un punto sfortunato, mentre la mediana dice come va di solito.
 
-Un esempio con CS7 a Cento Corde, registrata 10 volte. Le nove distanze prima della correzione, in fila, sono 3,2 · 3,5 · 3,8 · 4,9 · **5,6** · 5,6 · 6,6 · 11,1 · 13,1 cm. Quella in mezzo, la quinta, è la mediana: 5,6 cm. L'ultima è il caso peggiore: 13,1 cm. Dopo la correzione la fila diventa 0,8 · 1,0 · 1,0 · 1,0 · **1,1** · 1,7 · 2,5 · 4,3 · 5,0 cm, quindi mediana 1,1 e caso peggiore 5,0 cm. Il caso peggiore di prima e quello di dopo possono essere due confronti diversi: quello da 13,1 cm è sceso a 2,5, mentre i 5,0 cm vengono da uno che partiva da 5,6.
+Un esempio con CS7 a Cento Corde, registrata 10 volte. Le nove distanze prima della correzione, in fila, sono 4,9 · 5,1 · 6,5 · 7,4 · **7,4** · 7,4 · 8,3 · 10,9 · 11,1 cm. Quella in mezzo, la quinta, è la mediana: 7,4 cm. L'ultima è il caso peggiore: 11,1 cm. Dopo la correzione la fila diventa 0,6 · 0,8 · 0,9 · 1,0 · **1,1** · 1,3 · 3,2 · 4,0 · 4,4 cm, quindi mediana 1,1 e caso peggiore 4,4 cm. Il caso peggiore di prima e quello di dopo possono essere due confronti diversi: quello da 11,1 cm è sceso a 4,0, mentre i 4,4 cm vengono da uno che partiva da 5,1.
 
 La riga «Tutte» rifà il conto su tutti i confronti insieme: non è la media delle righe sopra.
 
@@ -240,40 +267,40 @@ Pozzo delle Cento Corde, una sessione, 9 stazioni e 36 ribattute:
 | Stazione | Confronti | Usati | Prima, mediana | Prima, caso peggiore | Dopo, mediana | Dopo, caso peggiore |
 |---|---|---|---|---|---|---|
 | CS1 | 2 | 2 | 2,7 cm | 4,2 cm | 0,3 cm | 0,4 cm |
-| CS3 | 2 | 2 | 7,3 cm | 9,5 cm | 0,3 cm | 0,4 cm |
-| CS4 | 1 | 1 | 3,3 cm | 3,3 cm | 1,1 cm | 1,1 cm |
-| CS5 | 8 | 7 | 2,8 cm | 3,3 cm | 0,7 cm | 1,3 cm |
-| CS6 | 4 | 4 | 3,7 cm | 5,7 cm | 0,5 cm | 0,6 cm |
-| CS7 | 9 | 9 | 5,6 cm | 13,1 cm | 1,1 cm | 5,0 cm |
-| CS8 | 3 | 3 | 2,4 cm | 2,9 cm | 0,6 cm | 0,6 cm |
-| S2 | 2 | 2 | 6,3 cm | 6,5 cm | 0,5 cm | 1,0 cm |
-| S4 | 2 | 2 | 8,9 cm | 9,2 cm | 1,1 cm | 1,2 cm |
-| Tutte | 33 | 32 | 3,6 cm | 13,1 cm | 0,7 cm | 5,0 cm |
+| CS3 | 2 | 2 | 9,1 cm | 10,7 cm | 0,6 cm | 0,6 cm |
+| CS4 | 1 | 1 | 3,2 cm | 3,2 cm | 1,4 cm | 1,4 cm |
+| CS5 | 8 | 8 | 3,7 cm | 14,4 cm | 1,4 cm | 4,4 cm |
+| CS6 | 4 | 4 | 3,0 cm | 6,0 cm | 0,5 cm | 0,5 cm |
+| CS7 | 9 | 9 | 7,4 cm | 11,1 cm | 1,1 cm | 4,4 cm |
+| CS8 | 3 | 3 | 4,2 cm | 8,3 cm | 0,9 cm | 0,9 cm |
+| S2 | 2 | 2 | 6,4 cm | 6,6 cm | 0,6 cm | 0,9 cm |
+| S4 | 2 | 2 | 4,3 cm | 4,5 cm | 1,2 cm | 1,4 cm |
+| Tutte | 33 | 33 | 5,1 cm | 14,4 cm | 0,9 cm | 4,4 cm |
 
-Di solito, quindi, un ripassaggio mostrava 3,6 cm di errore, e dopo la correzione ne restano 0,7. Un confronto è rimasto fuori dalla correzione: le due battute di CS5 distavano 14,4 cm e non tornavano con le pareti. Altre tre ribattute, senza il centro del cartellino, erano già state scartate prima: confrontando le foto delle due battute, il punto non era lo stesso o non si ritrovava.
+Di solito, quindi, un ripassaggio mostrava 5,1 cm di errore, e dopo la correzione ne restano 0,9. Tre ribattute, senza il centro del cartellino, erano già state scartate prima: confrontando le foto delle due battute, il punto non era lo stesso o non si ritrovava.
 
 Grotta Staricco, due sessioni nello stesso giorno, 57 ribattute. Dei 57 confronti, 52 sono dentro una sessione e 5 fra una sessione e l'altra. Le ribattute fatte subito dopo un salto di posizione del telefono non entrano nel conto:
 
 | Stazione | Confronti | Usati | Prima, mediana | Prima, caso peggiore | Dopo, mediana | Dopo, caso peggiore |
 |---|---|---|---|---|---|---|
-| CS1 | 5 | 4 | 7,0 cm | 18,0 cm | 0,7 cm | 2,1 cm |
+| CS1 | 5 | 4 | 7,3 cm | 14,7 cm | 0,9 cm | 3,4 cm |
 | CS2 | 1 | 0 | – | – | – | – |
-| CS3 | 4 | 4 | 14,2 cm | 19,6 cm | 1,4 cm | 2,1 cm |
-| CS4 | 5 | 5 | 8,9 cm | 16,1 cm | 1,4 cm | 1,7 cm |
-| CS5 | 4 | 4 | 3,8 cm | 12,2 cm | 0,3 cm | 0,5 cm |
-| CS6 | 3 | 2 | 11,2 cm | 20,9 cm | 0,7 cm | 1,0 cm |
-| CS7 | 8 | 6 | 11,7 cm | 19,2 cm | 0,9 cm | 1,0 cm |
-| CS8 | 6 | 3 | 19,4 cm | 25,8 cm | 0,9 cm | 0,9 cm |
-| CS9 | 5 | 3 | 12,4 cm | 12,8 cm | 0,3 cm | 1,0 cm |
-| CS10 | 5 | 5 | 18,3 cm | 23,7 cm | 0,8 cm | 1,9 cm |
-| CS11 | 2 | 0 | – | – | – | – |
-| CS12 | 3 | 2 | 5,0 cm | 7,5 cm | 0,5 cm | 0,5 cm |
-| CS13 | 3 | 2 | 13,7 cm | 25,6 cm | 0,3 cm | 0,3 cm |
-| CS14 | 2 | 2 | 2,9 cm | 4,8 cm | 0,4 cm | 0,5 cm |
-| S1 | 1 | 0 | – | – | – | – |
-| Tutte | 57 | 42 | 9,4 cm | 25,8 cm | 0,8 cm | 2,1 cm |
+| CS3 | 4 | 4 | 11,4 cm | 29,5 cm | 1,3 cm | 2,0 cm |
+| CS4 | 5 | 5 | 10,2 cm | 11,5 cm | 2,4 cm | 3,3 cm |
+| CS5 | 4 | 4 | 2,8 cm | 4,8 cm | 0,7 cm | 0,9 cm |
+| CS6 | 3 | 3 | 37,9 cm | 40,1 cm | 1,1 cm | 1,3 cm |
+| CS7 | 8 | 8 | 10,0 cm | 23,3 cm | 1,1 cm | 1,6 cm |
+| CS8 | 6 | 6 | 19,4 cm | 25,8 cm | 1,1 cm | 1,6 cm |
+| CS9 | 5 | 5 | 12,8 cm | 41,0 cm | 1,2 cm | 2,7 cm |
+| CS10 | 5 | 5 | 18,3 cm | 29,6 cm | 0,9 cm | 1,9 cm |
+| CS11 | 2 | 2 | 66,9 cm | 101,7 cm | 1,2 cm | 1,4 cm |
+| CS12 | 3 | 3 | 7,5 cm | 35,0 cm | 0,5 cm | 0,8 cm |
+| CS13 | 3 | 3 | 25,6 cm | 49,5 cm | 1,0 cm | 1,1 cm |
+| CS14 | 2 | 2 | 2,9 cm | 4,8 cm | 0,7 cm | 0,8 cm |
+| S1 | 1 | 1 | 32,7 cm | 32,7 cm | 0,7 cm | 0,7 cm |
+| Tutte | 57 | 55 | 11,4 cm | 101,7 cm | 1,0 cm | 3,4 cm |
 
-Di solito un ripassaggio mostrava 9,4 cm di errore, e dopo ne restano 0,8; il caso peggiore passa da 25,8 a 2,1 cm. Però 15 confronti su 57 non tornavano con le pareti, da 32 cm a quasi 4 metri, e il programma li ha tolti dalla correzione e segnalati uno per uno. È una grotta più lunga e su più livelli, e il telefono ha perso la posizione più di una volta. Senza le pareti a fare da controllo, quelle battute avrebbero deformato il rilievo.
+Di solito un ripassaggio mostrava 11,4 cm di errore, e dopo ne resta 1,0; il caso peggiore passa da 101,7 a 3,4 cm. Due confronti su 57 non tornavano con le pareti: il programma li ha tolti dalla correzione e segnalati. È una grotta più lunga e su più livelli, e il telefono ha perso la posizione più di una volta.
 
 ### Senza cartellini: la Grotta dell'Orso
 
