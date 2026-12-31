@@ -41,7 +41,7 @@ Sono versioni di prova. Il rilievo va sempre controllato da chi conosce la grott
 
 | Programma | Versione | Da dove |
 |---|---|---|
-| **Cave Survey Toolkit** per Windows | 0.291.6 | [CaveSurveyToolkit-Setup-0.291.6.exe](https://github.com/cave-survey-toolkit/.github/releases/download/toolkit-0.291.6/CaveSurveyToolkit-Setup-0.291.6.exe) |
+| **Cave Survey Toolkit** per Windows | 0.291.9 | [CaveSurveyToolkit-Setup-0.291.9.exe](https://github.com/cave-survey-toolkit/.github/releases/download/toolkit-0.291.9/CaveSurveyToolkit-Setup-0.291.9.exe) |
 | **CST Scan** per iPhone | 0.21.0, in arrivo; fino ad allora 0.20.8 | [TestFlight](https://testflight.apple.com/join/Q2TAuyH3), aprendo il link sull'iPhone |
 | **Cave Trace** per Android | 0.24.6 | [CaveTrace-0.24.6.apk](https://github.com/cave-survey-toolkit/.github/releases/download/cave-trace-0.24.6/CaveTrace-0.24.6.apk) |
 | **Cave Capture** per Android | 0.43 | [CaveCapture-0.43.apk](https://github.com/cave-survey-toolkit/.github/releases/download/cave-capture-0.43/CaveCapture-0.43.apk) |
