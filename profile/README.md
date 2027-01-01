@@ -41,12 +41,12 @@ Sono versioni di prova. Il rilievo va sempre controllato da chi conosce la grott
 
 | Programma | Versione | Da dove |
 |---|---|---|
-| **Cave Survey Toolkit** per Windows | 0.291.9 | [CaveSurveyToolkit-Setup-0.291.9.exe](https://github.com/cave-survey-toolkit/.github/releases/download/toolkit-0.291.9/CaveSurveyToolkit-Setup-0.291.9.exe) |
+| **Cave Survey Toolkit** per Windows | 0.293.0 | [CaveSurveyToolkit-Setup-0.293.0.exe](https://github.com/cave-survey-toolkit/.github/releases/download/toolkit-0.293.0/CaveSurveyToolkit-Setup-0.293.0.exe) |
 | **CST Scan** per iPhone | 0.21.0, in arrivo; fino ad allora 0.20.8 | [TestFlight](https://testflight.apple.com/join/Q2TAuyH3), aprendo il link sull'iPhone |
-| **Cave Trace** per Android | 0.24.6 | [CaveTrace-0.24.6.apk](https://github.com/cave-survey-toolkit/.github/releases/download/cave-trace-0.24.6/CaveTrace-0.24.6.apk) |
-| **Cave Capture** per Android | 0.43 | [CaveCapture-0.43.apk](https://github.com/cave-survey-toolkit/.github/releases/download/cave-capture-0.43/CaveCapture-0.43.apk) |
+| **Cave Trace** per Android | 0.24.9 | [CaveTrace-0.24.9.apk](https://github.com/cave-survey-toolkit/.github/releases/download/cave-trace-0.24.9/CaveTrace-0.24.9.apk) |
+| **Cave Capture** per Android | 0.46 | [CaveCapture-0.46.apk](https://github.com/cave-survey-toolkit/.github/releases/download/cave-capture-0.46/CaveCapture-0.46.apk) |
 
-- **Toolkit**: il setup non ha ancora una firma digitale. Se Windows mostra «PC protetto da Windows»: *Ulteriori informazioni*, poi *Esegui comunque*. L'installazione scarica Python e le librerie e dura 10-20 minuti. Dentro c'è una **grotta di esempio**, il Pozzo delle Cento Corde: nella finestra d'avvio, *Apri la grotta di esempio*, poi *Calcola il rilievo*.
+- **Toolkit**: il setup non ha ancora una firma digitale. Se Windows mostra "PC protetto da Windows": *Ulteriori informazioni*, poi *Esegui comunque*. L'installazione scarica Python e le librerie e dura 10-20 minuti. Dentro c'è una **grotta di esempio**, il Pozzo delle Cento Corde: nella finestra d'avvio, *Apri la grotta di esempio*, poi *Calcola il rilievo*.
 - **CST Scan**: la 0.21.0 è stata mandata ad Apple il 26-12-2026 e compare su TestFlight dopo il suo controllo, di solito entro un paio di giorni.
 - **Cave Trace** e **Cave Capture**: scaricare il file sul telefono e aprirlo; Android chiede di consentire l'installazione da questa origine. Valgono 30 giorni dall'installazione, poi si installa sopra la versione più recente: le sessioni restano.
 
@@ -260,7 +260,7 @@ I conti nelle tabelle sono questi:
 
 Un esempio con CS7 a Cento Corde, registrata 10 volte. Le nove distanze prima della correzione, in fila, sono 4,9 · 5,1 · 6,5 · 7,4 · **7,4** · 7,4 · 8,3 · 10,9 · 11,1 cm. Quella in mezzo, la quinta, è la mediana: 7,4 cm. L'ultima è il caso peggiore: 11,1 cm. Dopo la correzione la fila diventa 0,6 · 0,8 · 0,9 · 1,0 · **1,1** · 1,3 · 3,2 · 4,0 · 4,4 cm, quindi mediana 1,1 e caso peggiore 4,4 cm. Il caso peggiore di prima e quello di dopo possono essere due confronti diversi: quello da 11,1 cm è sceso a 4,0, mentre i 4,4 cm vengono da uno che partiva da 5,1.
 
-La riga «Tutte» rifà il conto su tutti i confronti insieme: non è la media delle righe sopra.
+La riga "Tutte" rifà il conto su tutti i confronti insieme: non è la media delle righe sopra.
 
 Pozzo delle Cento Corde, una sessione, 9 stazioni e 36 ribattute:
 
@@ -359,7 +359,7 @@ La prova ha fatto uscire anche i difetti da correggere: in **Cave Trace** quasi 
 
 ### Come leggere questi numeri
 
-I valori «dopo» di Cento Corde e Staricco sono bassi anche perché la correzione avvicina proprio quei punti: dicono che il conto torna, **non quanto il rilievo è preciso**. Per la precisione vale la prova che lascia fuori una ribattuta per volta.
+I valori "dopo" di Cento Corde e Staricco sono bassi anche perché la correzione avvicina proprio quei punti: dicono che il conto torna, **non quanto il rilievo è preciso**. Per la precisione vale la prova che lascia fuori una ribattuta per volta.
 
 Sono errori interni al rilievo. **Manca ancora la verifica con una poligonale misurata apposta**, e la tavola lo scrive nel cartiglio.
 
