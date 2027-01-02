@@ -192,14 +192,14 @@ Il Toolkit ha prodotto la tavola di **16 grotte**. Sviluppo e dislivello si rife
 | Arma di Pedegallo | non a catasto | Scaniverse | 30 m | 6 m |
 | Buranco de Strie | LI 315 | Scaniverse | 31 m | 23 m |
 | Grotta degli Scogli Neri | LI 435 | Scaniverse | 60 m | 4 m |
-| Grotta del Renovo | LI 256 | Scaniverse | 131 m | 10 m |
+| Grotta del Renovo | LI 256 | Scaniverse | 122 m | 10 m |
 | Grotta dell'Orso | Piemonte | **CST Scan**, senza cartellini | 245 m | 16 m |
 | Grotta della Ferrovia | LI 95 | Scaniverse | 46 m | 7 m |
 | Grotta della Pollera | LI 24 | laser scanner da treppiede | 487 m | 68 m |
 | Grotta di Valdemino | LI 160 | **CST Scan** con cartellini, più una nuvola da foto nella prima sala | 511 m | 28 m |
 | Grotta Staricco | LI 136 | **CST Scan** con cartellini, più Scaniverse | 223 m | 28 m |
 | Inghiottitoio Pian della Noce | LI 936 | Scaniverse | 23 m | 11 m |
-| Murgantin | LI 765 | Scaniverse | 198 m | 23 m |
+| Murgantin | LI 765 | Scaniverse | 198 m | 22 m |
 | Parmorari | non a catasto | altra app per iPhone | 71 m | 5 m |
 | Pozzo delle Cento Corde | LI 137 | **CST Scan** con cartellini | 35 m | 23 m |
 | Tana dell'Ermellino | LI 767 | Scaniverse | 117 m | 8 m |
@@ -209,30 +209,82 @@ Buranco de Strie: i numeri sono quelli del pozzo. Un'altra scansione segue la st
 
 **Solo Cento Corde, Staricco e Valdemino hanno i cartellini.** Nelle altre la forma della grotta c'è, ma mancano punti fissi su cui misurare l'errore, e sulla precisione non c'è una certezza. La Pollera è un caso a parte: viene da un laser scanner su treppiede, che non deriva camminando come un telefono.
 
-## Confronto con i rilievi tradizionali
+## Confronto con i rilievi del catasto
 
-Il rilievo del catasto non corregge mai quello del programma, quindi serve da controllo indipendente. Il disegno si appoggia sulla pianta del Toolkit cercando la posizione migliore, con la scala libera entro il 10 %.
+Il rilievo del catasto non corregge mai quello del programma, quindi serve da controllo indipendente. Il confronto con un disegno o una poligonale è stato possibile in dieci grotte.
 
-![Tre piante del Toolkit con sopra il disegno del catasto](img/confronto_catasto.png)
+### I numeri della scheda
 
-*In grigio la pianta del Toolkit, in arancio il contorno del disegno. Di Scogli Neri e Strapatente si confronta solo il tratto scansionato: i bordi dritti sono il taglio.*
-
-| Grotta | Disegno | Area in comune | Controllo allo specchio | Metà delle pareti entro | Scala |
+| Grotta | Sviluppo: Toolkit | Catasto | Dislivello: Toolkit | Catasto | Cosa dice |
 |---|---|---|---|---|---|
-| Scogli Neri, primi 60 m | 1970, 1:500, Gruppo Speleologico CAI Bolzaneto | 74 % | 42 % | 20 cm | uguale entro il 2 % |
-| Arma della Strapatente | 2006, R. Farinazzo, E. Massa, E. Quaglia, D. Vinai (CC BY-NC-SA 2.5) | 76 % | 51 % | 22 cm | uguale entro l'1 % |
-| Tana di Monte Grosso | 1978, Gruppo Speleologico Savonese | 61 % | 43 % | 28 cm | scansione più grande del 6 % |
+| Pozzo delle Cento Corde | 35 m | 36 m | 23 m | 24 m | torna |
+| Grotta Staricco | 223 m | 230 m | 28 m | 27 m | torna |
+| Inghiottitoio Pian della Noce | 23 m | 21 m | 11 m | 12 m | torna |
+| Tana di Monte Grosso | 48 m | 56,5 m | 12 m | 11,5 m | due rami corti non scansionati |
+| Andrassa da Campagna | 57 m | 45 m | 22 m | 25 m | noi contiamo anche due rami, 19 m |
+| Murgantin | 198 m | 260 m | 22 m | 16 m | circa 80 m non scansionati |
+| Grotta del Renovo | 122 m | 140 m | 10 m | 25 m | i 25 m non tornano con la descrizione della scheda |
+| Arma della Strapatente | 104 m | 203 m | 17 m | 18 m | i 203 m non tornano col disegno della stessa grotta |
+| Tana dell'Ermellino | 117 m | 210 m | 8 m | 11 m | manca il tratto finale; il rilievo del 1987 dice 130 m e 9 m |
 
-**Come si leggono.** L'area in comune è quella coperta da tutte e due le piante, divisa per l'area totale. Il controllo ripete il conto col disegno ribaltato allo specchio, sbagliato per forza: più i due numeri sono lontani, più la forma è davvero la stessa. Le pareti si misurano dove le due piante si sovrappongono. In scala 1:500 il tratto della penna copre da solo circa 25 cm.
+Valdemino, Pollera, Scogli Neri e Buranco de Strie sono scansionate solo in parte: confrontare il totale non avrebbe senso.
 
-**Contro una poligonale.** Del Pozzo delle Cento Corde esiste una poligonale del 2010, fatta con altri strumenti. Il percorso ricavato dalla scansione le sta in media a 27 cm in pianta. Nella seconda posizione migliore sarebbe a 2 metri. Lo sviluppo è 35 m contro 32,5.
+### La forma della pianta
 
-**Cosa non coincide:**
+Il disegno si appoggia sulla pianta del Toolkit cercando la posizione migliore, con la scala libera entro il 10 %.
 
-- a Monte Grosso il disegno ha due rami corti che la scansione non ha preso;
-- a Cento Corde il dislivello è 23,3 m, contro i 20,9 della poligonale e i 24 della scheda del catasto;
-- a Cento Corde, Andrassa e Staricco la sola forma della pianta non basta a decidere: il disegno combacia quasi uguale anche allo specchio;
-- a Scogli Neri il nord della tavola è preso dal disegno, quindi non è verificato.
+![Sei piante del Toolkit con sopra il disegno del catasto](img/confronto_catasto_sei.png)
+
+*In grigio la pianta del Toolkit, in arancio il contorno del disegno. Di Scogli Neri si confronta solo il tratto scansionato: il bordo dritto è il taglio.*
+
+| Grotta | Disegno | Area in comune | Controllo allo specchio | Metà delle pareti entro | Giudizio |
+|---|---|---|---|---|---|
+| Scogli Neri, primi 60 m | 1970, Gruppo Speleologico CAI Bolzaneto | 74 % | 42 % | 20 cm | la forma torna |
+| Arma della Strapatente | 2006, R. Farinazzo, E. Massa, E. Quaglia, D. Vinai | 76 % | 51 % | 22 cm | la forma torna |
+| Tana di Monte Grosso | 1978, Gruppo Speleologico Savonese | 61 % | 43 % | 28 cm | la forma torna, mancano due rami |
+| Tana dell'Ermellino | 1987, C. Grippa e G. Calandri, G.S. Imperiese | 58 % | 43 % | 60 cm | la forma torna, il disegno è piccolo |
+| Murgantin | 1972, Gruppo Grotte Genova | 29 % | 20 % | 28 cm | stesso percorso, disegno molto più stretto |
+| Pozzo delle Cento Corde | 2010, Gruppo Grotte Borgio Verezzi | 70 % | 66 % | 30 cm | non decide |
+| Andrassa da Campagna | 1970, C. Ravaccia, G.S.L. Issel | 62 % | 56 % | 20 cm | non decide |
+| Grotta Staricco | 1948, L. Erizzo ed E. E. Coddè | 61 % | 58 % | 80 cm | non decide |
+
+**Come si leggono.** L'area in comune è quella coperta da tutte e due le piante, divisa per l'area totale. Il controllo ripete il conto col disegno ribaltato allo specchio, sbagliato per forza: più i due numeri sono lontani, più la forma è davvero la stessa. Se sono vicini la pianta è tozza e il confronto **non decide**. Le pareti si misurano dove le due piante si sovrappongono. In scala 1:500 il tratto della penna copre da solo circa 25 cm. A Ermellino, Andrassa e Staricco la scala migliore sta al limite del 10 %, quindi questi tre confronti valgono meno.
+
+I contorni della Strapatente e di Cento Corde non si mostrano: le schede del catasto vietano la riproduzione di quei due disegni.
+
+A Scogli Neri il nord della tavola è preso dal disegno, quindi non è verificato.
+
+### Contro una poligonale
+
+| Grotta | Poligonale | In pianta | In quota |
+|---|---|---|---|
+| Pozzo delle Cento Corde | 2010, Gruppo Grotte Borgio Verezzi | 27 cm in media | 23,3 m contro 20,9 |
+| Grotta della Pollera, 118 m in comune | poligonale 3D a catasto | 117,2 m contro 118,1 | 46,4 m di discesa contro 47,6 |
+| Grotta di Valdemino | capisaldi già misurati | non verificata: le gallerie sono larghe | 7 cm di solito, 24 al massimo |
+
+### Dove il confronto non c'è
+
+Di Renovo e Pian della Noce a catasto non c'è un disegno. Alla Ferrovia l'unico rilievo a catasto è la tavola fatta col Toolkit. Pedegallo e Parmorari non sono a catasto. L'Orso è in Piemonte e il suo rilievo non è ancora stato cercato. Di Buranco de Strie esiste un rilievo del 2013, non ancora confrontato.
+
+### Lo scivolamento lungo la galleria
+
+In una galleria dritta e regolare le pareti sono quasi uguali anche un metro più avanti. Una scansione appoggiata troppo avanti o troppo indietro combacia lo stesso: è **scivolata** lungo la galleria.
+
+![Di lato le pareti si staccano, lungo la galleria quasi no](img/scivolamento.png)
+
+La prova è stata fatta agli Scogli Neri, spostando apposta un pezzo di galleria lungo 4 metri. Con 20 cm di errore di lato le pareti si staccano di 9 cm. Con 20 cm lungo la galleria si staccano di 3.
+
+**Cosa vuol dire.** La larghezza e la forma di un passaggio sono controllate bene dalle pareti, la sua lunghezza molto meno. Anche gli errori misurati sulle pareti sono ottimisti in quella direzione.
+
+**Cosa la tiene ferma:**
+
+- i **cartellini**, che sono punti fissi in tutte le direzioni;
+- la strada misurata dal telefono;
+- bivi, curve, sale e concrezioni, dove la roccia cambia.
+
+**Cosa fa il programma.** Quando cerca il posto di una scansione da zero e trova più posti buoni lungo la galleria, non decide e lo chiede. Quando invece si ripassa dallo stesso punto senza cartellino, lo scivolamento non viene segnalato. È un limite aperto.
+
+**In pratica:** un cartellino all'inizio e uno alla fine di ogni galleria lunga e uguale, ribattuti al ritorno.
 
 ## Quanto è preciso
 
